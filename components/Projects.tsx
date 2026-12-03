@@ -17,7 +17,7 @@ export default function Projects() {
 
       <ul className='relative w-full flex gap-5 px-5 md:px-10 overflow-x-scroll overflow-y-hidden snap-x snap-mandatory z-20 py-5'>
         {content.projects.map((project) => (
-          <ProjectCard key={project.repo} project={project} />
+          <ProjectCard key={project.name} project={project} />
         ))}
       </ul>
 

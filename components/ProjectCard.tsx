@@ -17,9 +17,11 @@ export default function ProjectCard({ project }: Props) {
       </ul>
       <p className='py-4 text-gray-300'>{project.description}</p>
       <div className='flex gap-6 items-center mt-auto'>
-        <a href={project.repo} target='_blank' rel='noopener noreferrer' className='underline hover:text-brand'>
-          Code<span className='sr-only'> for {project.name}</span>
-        </a>
+        {project.repo && (
+          <a href={project.repo} target='_blank' rel='noopener noreferrer' className='underline hover:text-brand'>
+            Code<span className='sr-only'> for {project.name}</span>
+          </a>
+        )}
         <a href={project.url} target='_blank' rel='noopener noreferrer' className='underline hover:text-brand'>
           Live site<span className='sr-only'> for {project.name}</span>
         </a>
