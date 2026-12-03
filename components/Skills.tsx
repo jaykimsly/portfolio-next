@@ -17,12 +17,12 @@ export default function Skills() {
       </h2>
 
       <p className='absolute top-36 uppercase tracking-[3px] text-gray-500 text-sm px-5'>
-        Hover over a skill for current proficiency
+        Tools I build with, and how well I know them
       </p>
 
-      <ul className='grid grid-cols-4 gap-3 sm:gap-5'>
-        {skills.map((skill, index) => (
-          <Skill key={skill.name} skill={skill} directionLeft={index < skills.length / 2} />
+      <ul className='grid grid-cols-4 gap-x-3 gap-y-4 sm:gap-x-6 sm:gap-y-6'>
+        {skills.map((skill) => (
+          <Skill key={skill.name} skill={skill} />
         ))}
       </ul>
     </motion.div>
