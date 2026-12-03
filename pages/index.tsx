@@ -40,16 +40,27 @@ export default function Home() {
 
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={person.summary} />
-        <meta property="og:image" content={person.profileImage} />
+        <meta property="og:image" content={person.ogImage ?? person.profileImage} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
         <meta property="og:url" content={person.siteUrl} />
         <meta property="og:type" content="website" />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={person.summary} />
-        <meta name="twitter:image" content={person.profileImage} />
+        <meta name="twitter:image" content={person.ogImage ?? person.profileImage} />
 
-        <link rel="icon" href={person.profileImage} />
+        {person.icons ? (
+          <>
+            <link rel="icon" type="image/svg+xml" href={person.logo} />
+            <link rel="icon" type="image/png" sizes="32x32" href={person.icons.favicon32} />
+            <link rel="apple-touch-icon" href={person.icons.appleTouch} />
+            <meta name="theme-color" content="#141416" />
+          </>
+        ) : (
+          <link rel="icon" href={person.profileImage} />
+        )}
         <link rel="canonical" href={person.siteUrl} />
       </Head>
 

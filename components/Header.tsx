@@ -7,6 +7,13 @@ export default function Header() {
 
     return (
         <header className='sticky top-0 p-5 flex items-start justify-between max-w-7xl mx-auto z-20 xl:items-center'>
+            <div className='flex items-center gap-4'>
+            {content.person.logo && (
+                <a href='#identity' className='shrink-0' aria-label={`${content.person.name}, back to top`}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={content.person.logo} alt='' width={40} height={40} className='rounded-lg' />
+                </a>
+            )}
             <motion.nav
                 aria-label="Social profiles"
                 initial={{ x: -500, opacity: 0, scale: 0.5 }}
@@ -25,6 +32,7 @@ export default function Header() {
                     />
                 ))}
             </motion.nav>
+            </div>
 
             <motion.a
                 href='#contact'
