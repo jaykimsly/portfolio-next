@@ -6,6 +6,12 @@ export interface Person {
   languages: string[];
   profileImage: string;
   aboutImage: string;
+  /** Square brand logo (SVG) used in headers. */
+  logo?: string;
+  /** Browser and home-screen icons. */
+  icons?: { favicon32: string; appleTouch: string; icon192: string; icon512: string };
+  /** 1200×630 link-preview image for the main site. */
+  ogImage?: string;
   siteUrl: string;
   summary: string;
   headlines: string[];
@@ -57,6 +63,12 @@ export interface ProjectEntry {
   /** Public source code, if any. Private projects leave it out and show no Code link. */
   repo?: string;
   url: string;
+  /** Screenshot of the live project, 16:10. */
+  image?: string;
+  /** Main technologies, shown as chips. */
+  stack?: string[];
+  /** Up to three short feature lines. */
+  highlights?: string[];
   portfolios: PortfolioId[];
 }
 
@@ -70,6 +82,8 @@ export interface Portfolio {
   framework: string;
   url: string;
   status: "live" | "soon";
+  /** 1200×630 link-preview image for this portfolio. */
+  ogImage?: string;
 }
 
 export interface Hub {

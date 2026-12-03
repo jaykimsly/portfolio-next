@@ -15,6 +15,10 @@ const nextConfig = {
         protocol: 'https',
         hostname: 'media.licdn.com',
       },
+      {
+        protocol: 'https',
+        hostname: 'www.jaykimsly.co.za',
+      },
     ],
   },
 }
