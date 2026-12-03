@@ -3,6 +3,7 @@ export interface Person {
   shortName: string;
   title: string;
   location: string;
+  email?: string;
   languages: string[];
   profileImage: string;
   aboutImage: string;

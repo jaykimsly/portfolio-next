@@ -14,7 +14,16 @@ export default function Contact() {
                 <span className='decoration-brand/50 underline'>Let&apos;s talk.</span>
             </h3>
 
-            <ul className='mt-12 space-y-8'>
+            {person.email && (
+                <p className='mt-12 text-xl md:text-3xl'>
+                    <span aria-hidden className='text-brand icon-pulse me-3'>&#9993;&#65039;</span>
+                    <a href={`mailto:${person.email}`} className='underline decoration-brand/50 hover:decoration-brand'>
+                        {person.email}
+                    </a>
+                </p>
+            )}
+
+            <ul className='mt-10 space-y-8'>
                 {phones.map((phone) => (
                     <li key={phone.number} className='flex flex-col items-center gap-3'>
                         <p className='text-2xl md:text-3xl'>

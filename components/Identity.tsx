@@ -41,7 +41,7 @@ export default function Identity() {
                 />
             </motion.div>
             <div className='z-20'>
-                <p className='text-sm uppercase text-gray-500 pb-2 tracking-[15px]'>
+                <p className='text-sm uppercase text-gray-500 pb-2 mt-4 sm:mt-0 tracking-[8px] sm:tracking-[15px]'>
                     {person.title}
                 </p>
                 <h1 className='text-4xl lg:text-6xl font-semibold px-10 min-h-[3em] md:min-h-0'>
