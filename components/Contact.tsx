@@ -23,6 +23,13 @@ export default function Contact() {
                 </p>
             )}
 
+            {person.cv && (
+                <a href={person.cv} download target='_blank' rel='noopener noreferrer'
+                    className='mt-8 inline-block rounded-full bg-brand px-6 py-3 font-semibold text-gray-900 hover:scale-105 transition-transform'>
+                    Download CV <span className='sr-only'>(PDF)</span>
+                </a>
+            )}
+
             <ul className='mt-10 space-y-8'>
                 {phones.map((phone) => (
                     <li key={phone.number} className='flex flex-col items-center gap-3'>
