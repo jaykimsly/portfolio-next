@@ -57,6 +57,13 @@ export default function Identity() {
                         </a>
                     ))}
                 </nav>
+
+                {person.cv && (
+                    <a href={person.cv} download target='_blank' rel='noopener noreferrer'
+                        className='mt-5 inline-block rounded-full bg-brand px-6 py-2 font-semibold text-gray-900 hover:scale-105 transition-transform'>
+                        Download CV <span className='sr-only'>(PDF)</span>
+                    </a>
+                )}
             </div>
         </div>
     );
